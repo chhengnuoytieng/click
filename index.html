@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body{
+            padding: 4rem;
+            font-family: sans-serif;
+
+        }
+        h1> span{
+            color: red;
+
+        }
+        button{
+            background-color: teal;
+            color: whitesmoke;
+            padding: .5rem 1rem;
+            cursor: pointer;
+            border: none;
+            border-radius: 10px;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+
+            box-shadow:  0 0 12px 8px rgba(0,0,0,0.3);
+        }
+        button:hover{
+            background-color: darkslategray;
+
+        }
+
+
+
+    </style>
+</head>
+<body>
+
+    <h1>HEllo <span>World!</span></h1>
+
+    <button>Say Hi</button>
+
+    <script>
+        const btnElement = document.querySelector("button")
+        const spanElment = document.querySelector("span")
+
+        btnElement.addEventListener("click", ()=>{
+            const yourName = prompt("please enter your name : ")
+            spanElment.textContent=yourName;
+        })
+
+
+
+
+    </script>
+</body>
+</html>
